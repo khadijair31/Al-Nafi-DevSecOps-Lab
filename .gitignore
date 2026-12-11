@@ -1,0 +1,24 @@
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
+# Logs
+*.log
+
+# Node.js
+node_modules/
+
+# Jenkins data
+jenkins_home/
+
+# Backup files
+*.tar
+*.tar.gz
+*.zip
+
+# Temporary files
+*.tmp
+.DS_Store

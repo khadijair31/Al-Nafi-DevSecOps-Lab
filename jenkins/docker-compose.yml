@@ -1,0 +1,21 @@
+
+services:
+  jenkins:
+    image: jenkins/jenkins:lts
+    container_name: jenkins
+    privileged: true
+    user: root
+    ports:
+      - "8080:8080"
+    volumes:
+      - jenkins_home:/var/jenkins_home
+    networks:
+      - devsecops-net
+
+volumes:
+  jenkins_home:
+
+networks:
+  devsecops-net:
+    external: true
+
